@@ -136,7 +136,7 @@ The whole site works without a key. Only the chat is disabled.
 
 Privacy: only **summary numbers** (totals, category amounts, scores) are sent to Gemini. Your email, notes and individual transactions are never sent.
 
-## How to use the app
+## How to use the app (remember to replace the config name and add the API key in .env)
 
 1. **Sign up** and log in.
 2. Go to **Goals** and set a **monthly budget** (needed for budget alerts and the budget score).
