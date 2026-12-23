@@ -81,15 +81,17 @@ SmartSave/
 ├── transactions.php     Add, list and delete transactions
 ├── goals.php            Monthly budget and savings goals
 ├── insights.php         AI analysis and the AI coach chat
-├── config.example.php   Settings template (copy to config.php)
+├── config.example.php   Settings template (replace the name as config.php)
 ├── .env.example         Template for the Gemini key (copy to .env)
 ├── includes/
 │   ├── bootstrap.php    DB connection, sessions, CSRF, helpers
 │   ├── ai.php           Analysis engine and Gemini call
 │   ├── header.php       Sidebar layout and 90% budget alert
 │   └── footer.php
-├── assets/              style.css, bundled Chart.js
-└── data/schema.sql      Database schema (import this)
+├── assets/
+│   ├── style.css, bundled Chart.js
+└── data/schema.sql  
+    ├──Database schema (import this)
 ```
 
 ## Installation (XAMPP on Windows)
@@ -132,7 +134,7 @@ The whole site works without a key. Only the chat is disabled.
    ```
 3. Reload the **AI Insights** page and ask a question.
 
-Privacy: only **summary numbers** (totals, category amounts, scores) are sent to Gemini. Your email, notes and individual transactions are never sent. **Never commit your key to GitHub.** `.env` is already in `.gitignore`.
+Privacy: only **summary numbers** (totals, category amounts, scores) are sent to Gemini. Your email, notes and individual transactions are never sent.
 
 ## How to use the app
 
@@ -197,11 +199,10 @@ Share the `https://<random>.trycloudflare.com/ai-savings/` link it prints. It st
 
 ## Limitations
 
-- Student project: not audited for production use. Use HTTPS and a strong database password if you host it publicly.
+- This is a student project, which is not audited for production use. Use HTTPS and a strong database password if host it publicly.
 - Transactions are entered manually (no bank or e-wallet import).
 - Single currency (MYR).
 - AI output is guidance, **not financial advice**.
 
 ## Author
-
-Final Year Project, Sunway University, Malaysia.
+Gan Wei Jun - Final Year Project, Sunway University, Malaysia.
