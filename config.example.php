@@ -15,7 +15,7 @@ define('DB_PASS', getenv('DB_PASS') ?: '');
 // Get a free key at https://aistudio.google.com/apikey, then paste it between the quotes below
 // (or set it as the GEMINI_API_KEY environment variable instead, which is safer for a shared server).
 // Leave empty ('') to keep the chat disabled; the rest of the site (forecasts, alerts, etc.) still works.
-// 读取根目录下的 .env 文件并注入环境变量
+// Read the .env file in the root directory and inject environment variables
 $envFile = __DIR__ . '/.env';
 if (is_readable($envFile)) {
     foreach (file($envFile, FILE_IGNORE_NEW_LINES | FILE_SKIP_EMPTY_LINES) as $line) {
@@ -28,7 +28,7 @@ if (is_readable($envFile)) {
     }
 }
 
-// 现在这里留空 '' 即可，代码会安全地从 .env 读取
+// leave this blank (i.e., ''), the code will securely read the value from the .env file.
 define('GEMINI_API_KEY', getenv('GEMINI_API_KEY') ?: '');   // paste your key here or set the env var
 define('GEMINI_MODEL', 'gemini-3.5-flash-lite');
 
